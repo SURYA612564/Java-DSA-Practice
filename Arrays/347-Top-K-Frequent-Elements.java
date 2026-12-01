@@ -1,0 +1,29 @@
+// Problem Number: 347
+// Problem Name: Top K Frequent Elements
+// Difficulty: Medium
+// Topic: Array
+// Problem Link: https://leetcode.com/problems/top-k-frequent-elements/
+// Time Complexity: O(n²)
+// Space Complexity: O(n)
+
+class Solution {
+    public int[] topKFrequent(int[] nums, int k) {
+        HashMap<Integer,Integer>map=new HashMap<>();
+        int arr[]=new int[k];
+        for(int x : nums)
+        {
+            map.put(x,map.getOrDefault(x,0)+1);
+        }
+        List<Map.Entry<Integer, Integer>> list = new ArrayList<>(map.entrySet());
+
+        Collections.sort(list, (a, b) -> b.getValue() - a.getValue());
+
+        for (int i = 0; i < k; i++) {
+            arr[i] = list.get(i).getKey();
+        }
+        
+
+        return arr;
+
+    }
+}
