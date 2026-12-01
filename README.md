@@ -30,6 +30,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0260 | [Single Number III](./Arrays/SingleNumberIII.java) | Medium | Java |
 | 0268 | [Missing Number](./Arrays/MissingNumber.java) | Easy | Java |
 | 0283 | [Move Zeroes](./Arrays/MoveZeroes.java) | Easy | Java |
+| 347 | [Top K Frequent Elements](./Arrays/347-Top-K-Frequent-Elements.java) | Medium | Java |
 | 0455 | [Assign Cookies](./Arrays/AssignCookies.java) | Easy | Java |
 | 0485 | [Max Consecutive Ones](./Arrays/MaxConsecutiveOnes.java) | Easy | Java |
 | 0645 | [Set Mismatch](./Arrays/SetMismatch.java) | Easy | Java |
