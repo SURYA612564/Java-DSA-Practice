@@ -22,6 +22,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0075 | [Sort Colors](./STRINGS/SortColors.java) | Medium | Java |
 | 0088 | [Merge Sorted Array](./Arrays/MergeSortedArray) | Easy | Java |
 | 0136 | [Single Number](./Arrays/SingleNumber.java) | Easy | Java |
+| 139 | [Word Break](./Array/139-Word-Break.java) | Medium | Java |
 | 0169 | [Majority Element](./Arrays/MajorityElement.java) | Easy | Java |
 | 0189 | [Rotate Array](./Arrays/RotateArray.java) | Medium | Java |
 | 0198 | [House Robber](./DYNAMIC%20PROGRAMMING/HouseRobber.java) | Medium | Java |
