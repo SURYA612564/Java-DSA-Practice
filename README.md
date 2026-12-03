@@ -109,6 +109,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0326 | [Power of Three](./MATH/PowerOfThree.java) | Easy | Java |
 | 0342 | [Power of Four](./MATH/PowerOfFour.java) | Easy | Java |
 | 0412 | [Fizz Buzz](./MATH/FizzBuzz.java) | Easy | Java |
+| 441 | [Arranging Coins](./MATH/441-Arranging-Coins.java) | Easy | Java |
 | 0507 | [Perfect Number](./MATH/PerfectNumber.java) | Easy | Java |
 | 0633 | [Sum of Square Numbers](./MATH/SumofSquareNumbers.java) | Medium | Java |
 | 0762 | [Prime Number of Set Bits in Binary Representation](./Math/762-Prime-Number-Of-Set-Bits-In-Binary-Representation.java) | Easy | Java |
