@@ -15,6 +15,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0026 | [Remove Duplicates from Sorted Array](./Arrays/26-Remove-Duplicates-From-Sorted-Array.java) | Easy | Java |
 | 0027 | [Remove Element](./Arrays/RemoveElement.java) | Easy | Java |
 | 0035 | [Search Insert Position](./Arrays/SearchInsertPosition.java) | Easy | Java |
+| 46 | [Permutations](./Array/46-Permutations.java) | Medium | Java |
 | 0053 | [Maximum Subarray](./DYNAMIC%20PROGRAMMING/53-Maximum-Subarray.java) | Medium | java |
 | 0054 | [Spiral Matrix](./Arrays/SpiralMatrix.java) | Medium | Java |
 | 0063 | [Unique Paths II](./BACKTRACKING/UniquePathsII.java) | Medium | Java |
