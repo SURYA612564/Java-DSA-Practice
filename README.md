@@ -36,6 +36,7 @@ A collection of my coding solutions and problem-solving practice.
 | 347 | [Top K Frequent Elements](./Arrays/347-Top-K-Frequent-Elements.java) | Medium | Java |
 | 0455 | [Assign Cookies](./Arrays/AssignCookies.java) | Easy | Java |
 | 0485 | [Max Consecutive Ones](./Arrays/MaxConsecutiveOnes.java) | Easy | Java |
+| 496 | [Next Greater Element I](./Array/496-Next-Greater-Element-I.java) | Easy | Java |
 | 0645 | [Set Mismatch](./Arrays/SetMismatch.java) | Easy | Java |
 | 0682 | [Baseball Game](./STRINGS/BaseballGame.java) | Easy | Java |
 | 0704 | [Binary Search](./Arrays/BinarySearch.java) | Easy | Java |
