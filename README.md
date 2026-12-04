@@ -21,6 +21,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0063 | [Unique Paths II](./BACKTRACKING/UniquePathsII.java) | Medium | Java |
 | 0066 | [Plus One](./Arrays/plusOne.java) | Easy | Java |
 | 0075 | [Sort Colors](./STRINGS/SortColors.java) | Medium | Java |
+| 78 | [Subsets](./Array/78-Subsets.java) | Medium | Java |
 | 0088 | [Merge Sorted Array](./Arrays/MergeSortedArray) | Easy | Java |
 | 0136 | [Single Number](./Arrays/SingleNumber.java) | Easy | Java |
 | 139 | [Word Break](./Array/139-Word-Break.java) | Medium | Java |
