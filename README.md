@@ -60,6 +60,7 @@ A collection of my coding solutions and problem-solving practice.
 | 3895 | [Count Digit Appearances](./Arrays/3895-Count-Digit-Appearances.java) | Medium | Java |
 | 3921 | [Score Validator](./STRINGS/ScoreValidator.java) | Easy | Java |
 | 3996 | [Even Number of Knight Moves](./Arrays/3996-Even-Number-Of-Knight-Moves.java) | Easy | Java |
+| 4034 | [Minimum Bishop Moves to Reach Target](./Array/4034-Minimum-Bishop-Moves-To-Reach-Target.java) | Medium | Java |
 | 4061 | [Minimum Queen Moves to Reach Target](./Array/4061-Minimum-Queen-Moves-To-Reach-Target.java) | Easy | Java |
 
 ### Batch Sync
