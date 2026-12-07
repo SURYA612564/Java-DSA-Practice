@@ -100,6 +100,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0567 | [Permutation in String](./STRINGS/PermutationInString.java) | Medium | Java |
 | 1935 | [Maximum Number of Words You Can Type](./STRINGS/1935-Maximum-Number-Of-Words-You-Can-Type.java) | Easy | Java |
 | 2287 | [Rearrange Characters to Make Target String](./Hash%20Table/2287-Rearrange-Characters-To-Make-Target-String.java) | Easy | Java |
+| 3120 | [Count the Number of Special Characters I](./Hash%20Table/3120-Count-The-Number-Of-Special-Characters-I.java) | Easy | Java |
 | 3438 | [Find Valid Pair of Adjacent Digits in String](./Hash%20Table/3438-Find-Valid-Pair-Of-Adjacent-Digits-In-String.java) | Easy | java |
 
 ### Math
