@@ -138,6 +138,7 @@ A collection of my coding solutions and problem-solving practice.
 | 1143 | [Longest Common Subsequence](./DYNAMIC%20PROGRAMMING/1143-Longest-Common-Subsequence.java) | Medium | java |
 | 1507 | [Reformat Date](./MATH/ReformatDate.java) | Easy | Java |
 | 1556 | [Thousand Separator](./MATH/ThousandSeparator.java) | Easy | Java |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](./String/2086-Minimum-Number-Of-Food-Buckets-To-Feed-The-Hamsters.java) | Medium | Java |
 | 2315 | [Count Asterisks](./STRINGS/CountAsterisks.java) | Easy | Java |
 | 3174 | [Clear Digits](./STACK/ClearDigits.java) | Easy | Java |
 | 3813 | [Vowel-Consonant Score](./STRINGS/VowelConsonantScore.java) | Easy | Java |
