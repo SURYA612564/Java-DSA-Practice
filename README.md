@@ -122,6 +122,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0633 | [Sum of Square Numbers](./MATH/SumofSquareNumbers.java) | Medium | Java |
 | 0762 | [Prime Number of Set Bits in Binary Representation](./Math/762-Prime-Number-Of-Set-Bits-In-Binary-Representation.java) | Easy | Java |
 | 836 | [Rectangle Overlap](./Math/836-Rectangle-Overlap.java) | Easy | Java |
+| 1323 | [Maximum 69 Number](./Math/1323-Maximum-69-Number.java) | Easy | Java |
 | 1952 | [Three Divisors](./MATH/ThreeDivisors.java) | Easy | Java |
 | 2652 | [Sum Multiples](./MATH/SumMultiples.java) | Easy | Java |
 | 3516 | [Find Closest Person](./MATH/FindClosestPerson.java) | Easy | Java |
