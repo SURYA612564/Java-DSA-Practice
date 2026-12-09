@@ -52,6 +52,7 @@ A collection of my coding solutions and problem-solving practice.
 | 2032 | [Two Out of Three](./Arrays/2032-Two-Out-Of-Three.java) | Easy | Java |
 | 2133 | [Check if Every Row and Column Contains All Numbers](./Arrays/2133-Check-If-Every-Row-And-Column-Contains-All-Numbers.java) | Easy | java |
 | 2605 | [Form Smallest Number From Two Digit Arrays](./Array/2605-Form-Smallest-Number-From-Two-Digit-Arrays.java) | Easy | Java |
+| 2639 | [Find The Width Of Columns Of A Grid](./Array/2639-Find-The-Width-Of-Columns-Of-A-Grid.java) | Easy | Java |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](./Arrays/2913-Subarrays-Distinct-Element-Sum-Of-Squares-I.java) | Easy | Java |
 | 2923 | [Find Champion I](./Array/2923-Find-Champion-I.java) | Easy | Java |
 | 3046 | [Split the Array](./Arrays/3046-Split-The-Array.java) | Easy | Java |
