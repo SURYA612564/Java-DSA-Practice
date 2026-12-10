@@ -135,6 +135,7 @@ A collection of my coding solutions and problem-solving practice.
 | --- | --- | --- | --- |
 | 0020 | [Valid Parentheses](./STACK/ValidParentheses.java) | Easy | Java |
 | 0058 | [Length of Last Word](./STRINGS/LengthofLastWord.java) | Easy | Java |
+| 551 | [Student Attendance Record I](./String/551-Student-Attendance-Record-I.java) | Easy | Java |
 | 0657 | [Robot Return to Origin](./STRINGS/RobotReturntoOrigin.java) | Easy | Java |
 | 0709 | [To Lower Case](./STRINGS/toLowerCase.java) | Easy | Java |
 | 0824 | [Goat Latin](./STRINGS/GoatLatin.java) | Easy | Java |
