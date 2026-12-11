@@ -58,7 +58,7 @@ A collection of my coding solutions and problem-solving practice.
 | 3046 | [Split the Array](./Arrays/3046-Split-The-Array.java) | Easy | Java |
 | 3842 | [Toggle Light Bulbs](./MATH/ToggleLightBulbs.java) | Easy | Java |
 | 3861 | [Minimum Capacity Box](./Arrays/MinimumCapacityBox.java) | Easy | Java |
-| 3895 | [Count Digit Appearances](./Arrays/3895-Count-Digit-Appearances.java) | Medium | Java |
+| 3895 | [Count Digit Appearances](./Array/3895-Count-Digit-Appearances.java) | Medium | Java |
 | 3921 | [Score Validator](./STRINGS/ScoreValidator.java) | Easy | Java |
 | 3996 | [Even Number of Knight Moves](./Arrays/3996-Even-Number-Of-Knight-Moves.java) | Easy | Java |
 | 4034 | [Minimum Bishop Moves to Reach Target](./Array/4034-Minimum-Bishop-Moves-To-Reach-Target.java) | Medium | Java |
