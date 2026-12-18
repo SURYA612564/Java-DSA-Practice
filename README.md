@@ -44,6 +44,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0740 | [Delete and Earn](./DYNAMIC%20PROGRAMMING/DeleteandEarn.java) | Medium | java |
 | 0980 | [Unique Paths III](./BACKTRACKING/UniquePathsIII.java) | Hard | Java |
 | 1051 | [Height Checker](./Arrays/HeightChecker.java) | Easy | Java |
+| 1437 | [Check If All 1s Are At Least Length K Places Away](./Array/1437-Check-If-All-1s-Are-At-Least-Length-K-Places-Away.java) | Easy | Java |
 | 1475 | [Final Prices With a Special Discount in a Shop](./Arrays/1475-Final-Prices-With-A-Special-Discount-In-A-Shop.java) | Easy | Java |
 | 1512 | [Number of Good Pairs](./Arrays/NumberOfGoodPairs.java) | Easy | Java |
 | 1534 | [Count Good Triplets](./Arrays/countGoodTriplets.java) | Easy | Java |
