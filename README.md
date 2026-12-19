@@ -51,6 +51,7 @@ A collection of my coding solutions and problem-solving practice.
 | 1550 | [Three Consecutive Odds](./Arrays/ThreeConsecutiveOdds.java) | Easy | Java |
 | 1672 | [Richest Customer Wealth](./Arrays/RichestCustomerWealth.java) | Easy | Java |
 | 1816 | [Truncate Sentence](./STRINGS/TruncateSentence.java) | Easy | Java |
+| 1961 | [Check If String Is A Prefix Of Array](./Array/1961-Check-If-String-Is-A-Prefix-Of-Array.java) | Easy | Java |
 | 1967 | [Number Of Strings That Appear As Substrings In Word](./Array/1967-Number-Of-Strings-That-Appear-As-Substrings-In-Word.java) | Easy | Java |
 | 2032 | [Two Out of Three](./Arrays/2032-Two-Out-Of-Three.java) | Easy | Java |
 | 2133 | [Check if Every Row and Column Contains All Numbers](./Arrays/2133-Check-If-Every-Row-And-Column-Contains-All-Numbers.java) | Easy | java |
