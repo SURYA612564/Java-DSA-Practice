@@ -41,7 +41,7 @@ A collection of my coding solutions and problem-solving practice.
 | 0645 | [Set Mismatch](./Arrays/SetMismatch.java) | Easy | Java |
 | 0682 | [Baseball Game](./STRINGS/BaseballGame.java) | Easy | Java |
 | 0704 | [Binary Search](./Arrays/BinarySearch.java) | Easy | Java |
-| 0740 | [Delete and Earn](./DYNAMIC%20PROGRAMMING/DeleteandEarn.java) | Medium | java |
+| 740 | [Delete And Earn](./DYNAMIC%20PROGRAMMING/740-Delete-And-Earn.java) | Medium | Java |
 | 0980 | [Unique Paths III](./BACKTRACKING/UniquePathsIII.java) | Hard | Java |
 | 1051 | [Height Checker](./Arrays/HeightChecker.java) | Easy | Java |
 | 1437 | [Check If All 1s Are At Least Length K Places Away](./Array/1437-Check-If-All-1s-Are-At-Least-Length-K-Places-Away.java) | Easy | Java |
