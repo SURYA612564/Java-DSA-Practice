@@ -61,6 +61,7 @@ A collection of my coding solutions and problem-solving practice.
 | 2706 | [Buy Two Chocolates](./Array/2706-Buy-Two-Chocolates.java) | Easy | Java |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](./Arrays/2913-Subarrays-Distinct-Element-Sum-Of-Squares-I.java) | Easy | Java |
 | 2923 | [Find Champion I](./Array/2923-Find-Champion-I.java) | Easy | Java |
+| 3000 | [Maximum Area Of Longest Diagonal Rectangle](./Array/3000-Maximum-Area-Of-Longest-Diagonal-Rectangle.java) | Easy | Java |
 | 3046 | [Split the Array](./Arrays/3046-Split-The-Array.java) | Easy | Java |
 | 3842 | [Toggle Light Bulbs](./MATH/ToggleLightBulbs.java) | Easy | Java |
 | 3861 | [Minimum Capacity Box](./Arrays/MinimumCapacityBox.java) | Easy | Java |
